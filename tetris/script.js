@@ -219,6 +219,8 @@ document.addEventListener('keydown', (e) => {
     if (e.code === 'Space') { init(); gameState = 'playing'; }
     return;
   }
+  if (paused && e.code !== 'KeyQ') return;
+  if (e.code === 'KeyQ' && e.repeat) return;
   if (e.code === 'ArrowLeft' || e.code === 'KeyA') { keys.left = true; keys.down = false; }
   if (e.code === 'ArrowRight' || e.code === 'KeyD') { keys.right = true; }
   if (e.code === 'ArrowDown' || e.code === 'KeyS') keys.down = true;
