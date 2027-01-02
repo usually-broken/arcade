@@ -18,4 +18,4 @@ Looking for testers — our name is usually-broken, so if you find bugs you're j
 
 Licensed under MIT. See LICENSE for details. Want to contribute? See CONTRIBUTING.md.
 
-Live at [https://usually-broken.github.io/arcade/](https://usually-broken.github.io/arcade/). Every asset is included — nothing loads from external sources.
+Live at [https://arcade.clickthis.page/](https://arcade.clickthis.page/). Every asset is included — nothing loads from external sources.
